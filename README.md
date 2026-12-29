@@ -1,6 +1,21 @@
+<div align="center">
+  <img src="assets/banner.png" alt="Jarvis AI Banner" width="100%">
+</div>
+
 # Jarvis AI – Voice Assistant
 
+<p align="center">
+  My 4th Python Project | Built by Aashir Rind
+</p>
+
 A Python-based voice assistant inspired by JARVIS. It listens to voice commands and performs everyday tasks.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python">
+  <img src="https://img.shields.io/badge/OpenAI-API-black?logo=openai">
+  <img src="https://img.shields.io/badge/Status-Completed-success">
+  <img src="https://img.shields.io/badge/Project-4-orange">
+</p>
 
 ## Features
 
@@ -48,3 +63,9 @@ python main.py
 **Aashir Rind**
 
 BSIT Student – University of Sindh
+
+## Demo
+
+Jarvis AI listens for voice commands and performs tasks such as opening websites, playing music, fetching news, and answering questions using AI.
+
+*Screenshots and demonstration video coming soon.*
